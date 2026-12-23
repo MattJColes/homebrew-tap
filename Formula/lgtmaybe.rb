@@ -3,8 +3,8 @@ class Lgtmaybe < Formula
 
   desc "Provider-agnostic pull request reviewer with keyless cloud auth"
   homepage "https://lgtmaybe.coles.codes/"
-  url "https://files.pythonhosted.org/packages/4d/0e/29047956e0445298e32cf5cc03264229609640e83e4e4d377e1ef01496ff/lgtmaybe-4.11.0.tar.gz"
-  sha256 "97e065b7ab29bd17680b347f05bcfc14263698e146b3fe2ee87b98236d8feb9d"
+  url "https://files.pythonhosted.org/packages/f8/52/6a6ce6f19a20951fc524f90f7be8a35d21ecfd4fe4cead4050ec9eb47bfb/lgtmaybe-4.12.0.tar.gz"
+  sha256 "cb754705396e008b98d35fbd6fc6de3b16f66357b4cfa69cb3e8cbafa9563e19"
   license "MIT"
 
   # The dependency wheels ship prebuilt extension dylibs (e.g. jiter) whose
