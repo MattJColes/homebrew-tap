@@ -3,8 +3,8 @@ class Lgtmaybe < Formula
 
   desc "Provider-agnostic pull request reviewer with keyless cloud auth"
   homepage "https://lgtmaybe.coles.codes/"
-  url "https://files.pythonhosted.org/packages/22/68/7f92d3d5f4b9e86f86baa89ad5c5ed109cc4581fa43149fcae7af6312d39/lgtmaybe-4.14.0.tar.gz"
-  sha256 "70d402729b85a5e37e3c7261dd112e85c2f1c321574c73a97685f84e85196b8d"
+  url "https://files.pythonhosted.org/packages/75/92/0e115e525b0467e03392d0b430bb35e5ad3cc98941a10e616fd9bee23d40/lgtmaybe-4.15.0.tar.gz"
+  sha256 "2401b298a97f333c70d54c25f3dea57f7a95aa6b3cbdfa8b668537a91004bc7a"
   license "MIT"
 
   # The dependency wheels ship prebuilt extension dylibs (e.g. jiter) whose
@@ -29,7 +29,7 @@ class Lgtmaybe < Formula
     # installs even while PyPI's index still serves a page without it.
     system "python3.12", "-m", "venv", libexec
     system libexec/"bin/python", "-m", "pip", "install", "--prefer-binary",
-           "lgtmaybe[mcp] @ https://files.pythonhosted.org/packages/b1/58/33eca0abc628153fa357b8d5b95a36d3b7ecdeac179d8b54c0d43aa3eb19/lgtmaybe-4.14.0-py3-none-any.whl#sha256=d15a25524c5151da165bab7aaf83d8ef5bb45abd99ef65218d097ec1cab9bce7"
+           "lgtmaybe[mcp] @ https://files.pythonhosted.org/packages/6c/2b/ceee8ea5fa84e7d2cfeb7756d52b5507fcf8f0a799351a732c9b8ce1c06e/lgtmaybe-4.15.0-py3-none-any.whl#sha256=60cc104f0c0a91ddeb59b09721b24f41e00b9f2d27d359be0ba099e6e23c105a"
     bin.install_symlink libexec/"bin/lgtmaybe"
   end
 
