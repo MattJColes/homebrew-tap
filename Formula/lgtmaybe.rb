@@ -3,8 +3,8 @@ class Lgtmaybe < Formula
 
   desc "Provider-agnostic pull request reviewer with keyless cloud auth"
   homepage "https://lgtmaybe.coles.codes/"
-  url "https://files.pythonhosted.org/packages/64/62/f647052e37c140f15b37b4f588ae310f98cfe0c49fc44827f879a3bd5532/lgtmaybe-4.13.2.tar.gz"
-  sha256 "5a474154a02b26a3d490d30b78e5482c90bd9837cc2aed7f3131ab6dff044f0c"
+  url "https://files.pythonhosted.org/packages/93/89/ad902a775bb3697c769f854335fcfa1ee5998a4ba35af2cc706207cb161a/lgtmaybe-4.13.3.tar.gz"
+  sha256 "18a584624f47320350ab1566a39abb38ca4c4ad9bda44bdc755805361b1cc108"
   license "MIT"
 
   # The dependency wheels ship prebuilt extension dylibs (e.g. jiter) whose
@@ -25,10 +25,11 @@ class Lgtmaybe < Formula
     # virtualenv. --prefer-binary makes pip back off to the newest version
     # that has a macOS-compatible wheel instead of grabbing a newer sdist it
     # would then fail to compile. The venv is created plainly so ensurepip
-    # provides pip.
+    # provides pip. lgtmaybe itself is named by wheel URL, so a new release
+    # installs even while PyPI's index still serves a page without it.
     system "python3.12", "-m", "venv", libexec
     system libexec/"bin/python", "-m", "pip", "install", "--prefer-binary",
-           "lgtmaybe[mcp]==#{version}"
+           "lgtmaybe[mcp] @ https://files.pythonhosted.org/packages/ed/83/11ae05fb19f1dffb3f945fbdeeeec7414320e593cfdc65181d0285ee3ab3/lgtmaybe-4.13.3-py3-none-any.whl#sha256=beddfc97aa23035f8b960d43645882c6b4c0168f35a82335b20f1a8e6a2ceb76"
     bin.install_symlink libexec/"bin/lgtmaybe"
   end
 
